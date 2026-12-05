@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="./readme/banner.png" alt="Banner Principal: Logo do App Nhac" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/MariaDB-%23003545.svg?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+</p>
+
 # Nhac Backend
 API de delivery que atende o app de clientes, o app de entregadores e o painel do lojista. Implementada em **Java 25, Spring Boot 4.1, Spring Security, JPA/Hibernate, MariaDB e Flyway**.
 
